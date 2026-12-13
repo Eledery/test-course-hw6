@@ -1,0 +1,22 @@
+from unittest.mock import Mock
+
+from ru.hse.IAuthorizationSource import IAuthorizationSource
+from ru.hse.OperationResponse import OperationResponse
+from ru.hse.client import ApiClient
+from ru.hse.client.Client import Client
+from tests.ru.hse.client.TestServerClientSystem import TestServerClientSystem
+
+TestServerClientSystem.server_for_tests
+Mock.return_value
+Mock.side_effect
+OperationResponse.ACCOUNT_MANAGER_RESPONSE
+OperationResponse.NO_USER_INCORRECT_PASSWORD_RESPONSE
+OperationResponse.UNDEFINED_ERROR_RESPONSE
+OperationResponse.SUCCEED_RESPONSE
+OperationResponse.NO_MONEY_RESPONSE
+OperationResponse.ENCODING_ERROR_RESPONSE
+OperationResponse.ALREADY_INITIATED_RESPONSE
+OperationResponse.NULL_ARGUMENT_EXCEPTION
+ApiClient.ping
+IAuthorizationSource.ping
+Client.get_account_manager
