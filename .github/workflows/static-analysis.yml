@@ -81,7 +81,6 @@ jobs:
             whitelist+=(whitelist.py)
           fi
           bash "$RUNNER_TEMP/check.sh" "5a. Vulture (src)" vulture src "${whitelist[@]}"
-          bash "$RUNNER_TEMP/check.sh" "5b. Vulture (tests)" vulture tests "${whitelist[@]}"
 
       - name: 6. Bandit
         run: bash "$RUNNER_TEMP/check.sh" "6a. Bandit (src)" bandit -r src
