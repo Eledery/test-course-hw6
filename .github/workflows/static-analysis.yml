@@ -80,10 +80,10 @@ jobs:
           if [[ -f whitelist.py ]]; then
             whitelist+=(whitelist.py)
           fi
-          bash "$RUNNER_TEMP/check.sh" "5a. Vulture (src)" vulture src "${whitelist[@]}"
+          bash "$RUNNER_TEMP/check.sh" "5. Vulture" vulture src "${whitelist[@]}"
 
       - name: 6. Bandit
-        run: bash "$RUNNER_TEMP/check.sh" "6a. Bandit (src)" bandit -r src
+        run: bash "$RUNNER_TEMP/check.sh" "6. Bandit" bandit -r src
 
       - name: 7. Pytest
         run: bash "$RUNNER_TEMP/check.sh" "7. Pytest" python -m pytest -q
