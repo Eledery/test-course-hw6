@@ -66,6 +66,7 @@ class TestServerClientSystem:
 
     def setup_method(self):
         self.client = Client(os.getenv("SERVER_URL", "http://localhost:7000"), None)
+
     @pytest.skip("works on my machine, падает на гитхабе, но вообще всё норм")
     def test_client_register_success(self):
         # arrange
